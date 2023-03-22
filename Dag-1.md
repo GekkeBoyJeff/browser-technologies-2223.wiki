@@ -46,4 +46,11 @@ Om te zien hoe een webpagina eruitziet en zich gedraagt wanneer JavaScript is ui
 
 Je moet weten dat JavaScript uitgeschakeld blijft in het huidige tabblad zolang DevTools geopend is. Om te controleren of en hoe de pagina afhankelijk is van JavaScript tijdens het laden, kun je de pagina opnieuw laden. Je kunt JavaScript ook uitschakelen in de instellingen.
 
+##### Hoe test ik een website zonder cookies & local storage
+
+Om webopslag (Web Storage) in Edge in of uit te schakelen, volg je deze stappen:
+
+1. Selecteer Instellingen → Cookies en site-machtigingen of typ edge://settings/content/cookies in de adresbalk.
+2. Selecteer op het volgende scherm "Sta alle cookies toe" of "Blokkeer alle cookies" om in of uit te schakelen.
+   Opmerking: dit zal zowel de Web Storage als de cookies beïnvloeden. Edge biedt momenteel geen aparte optie om Web Storage afzonderlijk van cookies in of uit te schakelen.
 
