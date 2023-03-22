@@ -1,7 +1,0 @@
-Deze lessen zijn gericht op het bouwen van websites met het concept van 'progressive enhancement', waarbij de focus ligt op het creëren van websites die werken op verschillende browsers en apparaten met verschillende niveaus van functionaliteit en ondersteuning. Om dit te bereiken, zullen de leerdoelen van de lessen zich richten op het begrijpen en toepassen van deze aanpak, evenals het onderzoeken en implementeren van browser technologieën om de gebruikerservaring te verbeteren.
-
-Een belangrijk onderdeel van deze cursus is het leren hoe je feature detection kunt gebruiken om te anticiperen op verschillende scenario's en om ervoor te zorgen dat de website nog steeds werkt en toegankelijk is, zelfs als bepaalde technologieën zoals JavaScript of CSS niet beschikbaar zijn of niet worden ondersteund door de browser of het apparaat van de gebruiker.
-
-Tijdens de lessen zal je leren hoe je de toegankelijkheid en functionaliteit van een website kunt testen en verbeteren om ervoor te zorgen dat deze geschikt is voor verschillende gebruikers. Dit is essentieel om een robuuste en toegankelijke website te bouwen die voldoet aan de behoeften van alle gebruikers.
-
-Aan het einde van de cursus zal je werk worden beoordeeld om te zien hoe goed je deze principes hebt begrepen en toegepast. Het is daarom belangrijk om de verschillende aspecten van progressive enhancement, browser technologieën, en feature detection te begrijpen om een succesvolle website te bouwen die voldoet aan de behoeften van alle gebruikers.
